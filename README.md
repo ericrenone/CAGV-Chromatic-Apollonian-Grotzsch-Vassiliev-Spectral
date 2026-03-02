@@ -1,4 +1,5 @@
-# CAGV — Chromatic-Apollonian Grötzsch-Vassiliev Spectral Framework
+# CAGV-Chromatic-Apollonian-Grotzsch-Vassiliev-Spectral
+
 ## Four-Color Planarity, Grötzsch Triangle-Freeness, Apollonian Unique Compression, Hadwiger-Nelson Continuum Dimension, and Vassiliev Finite-Type Trajectory Invariants as the Planar-Topological Layer of the Learning Spectral Geometry
 ### A Unified Framework Extension — Bridges XXXI · XXXII · XXXIII
 #### Modules: CAGV · PCGK · APSC · HKVS
